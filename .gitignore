@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# Download e file temporanei
+Downloads/
+downloads/
+*.part
+*.ytdl
+*.tmp
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

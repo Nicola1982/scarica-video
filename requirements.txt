@@ -1,0 +1,4 @@
+# Facoltativo: al primo avvio scarica_video.py installa da solo i componenti necessari.
+# Questo file serve solo per l'installazione manuale.
+yt-dlp[default,curl-cffi]
+imageio-ffmpeg
